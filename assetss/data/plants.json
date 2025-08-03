@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Cactus",
+    "suitableClimates": ["hot"],
+    "careTips": "Needs direct sunlight and little water"
+  },
+  {
+    "name": "Aloe Vera",
+    "suitableClimates": ["hot", "mild"],
+    "careTips": "Bright light and well-draining soil"
+  },
+  {
+    "name": "Lavender",
+    "suitableClimates": ["hot", "mild"],
+    "careTips": "Full sun and minimal watering"
+  },
+  {
+    "name": "Mint",
+    "suitableClimates": ["mild", "cold"],
+    "careTips": "Moist soil and partial shade"
+  },
+  {
+    "name": "Basil",
+    "suitableClimates": ["mild"],
+    "careTips": "Needs partial sun and moist soil"
+  },
+  {
+    "name": "Rosemary",
+    "suitableClimates": ["hot", "mild"],
+    "careTips": "Well-drained soil and full sun"
+  },
+  {
+    "name": "Spider Plant",
+    "suitableClimates": ["cold", "mild"],
+    "careTips": "Indirect sunlight and regular watering"
+  },
+  {
+    "name": "Peace Lily",
+    "suitableClimates": ["cold", "mild"],
+    "careTips": "Shade and moist soil"
+  },
+  {
+    "name": "Snake Plant",
+    "suitableClimates": ["hot", "mild"],
+    "careTips": "Low light and dry conditions"
+  },
+  {
+    "name": "Parsley",
+    "suitableClimates": ["mild", "cold"],
+    "careTips": "Moist soil and moderate light"
+  },
+  {
+    "name": "Thyme",
+    "suitableClimates": ["hot"],
+    "careTips": "Dry soil and full sunlight"
+  },
+  {
+    "name": "Cilantro",
+    "suitableClimates": ["cold", "mild"],
+    "careTips": "Cool temperatures and regular watering"
+  },
+  {
+    "name": "Chives",
+    "suitableClimates": ["cold", "mild"],
+    "careTips": "Moist soil and full sun"
+  },
+  {
+    "name": "Oregano",
+    "suitableClimates": ["hot", "mild"],
+    "careTips": "Dry soil and plenty of sun"
+  },
+  {
+    "name": "Lettuce",
+    "suitableClimates": ["cold", "mild"],
+    "careTips": "Cool climate and moist soil"
+  },
+  {
+    "name": "Tomato",
+    "suitableClimates": ["hot", "mild"],
+    "careTips": "Full sun and regular watering"
+  },
+  {
+    "name": "Strawberry",
+    "suitableClimates": ["cold", "mild"],
+    "careTips": "Cool temperature and rich soil"
+  },
+  {
+    "name": "Carrot",
+    "suitableClimates": ["cold", "mild"],
+    "careTips": "Loose soil and consistent moisture"
+  },
+  {
+    "name": "Sunflower",
+    "suitableClimates": ["hot"],
+    "careTips": "Full sun and deep watering"
+  },
+  {
+    "name": "Fiddle Leaf Fig",
+    "suitableClimates": ["mild"],
+    "careTips": "Bright, indirect light and warm climate"
+  }
+]
